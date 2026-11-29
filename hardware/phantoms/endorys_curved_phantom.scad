@@ -1,4 +1,4 @@
-﻿// ENDORYS Platform — Protocol E001 Parametric Curved-Surface Phantom Mold & Probe Cradle
+// ENDORYS Platform — Protocol E001 Parametric Curved-Surface Phantom Mold & Probe Cradle
 // License: CC-BY-4.0 (Documentation & Reference Test Fixtures)
 // Note: Commercial hardware & closed-loop CQI gating patent rights reserved (IN 202641134091).
 
