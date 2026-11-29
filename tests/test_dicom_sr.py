@@ -25,10 +25,10 @@ class TestDicomSrProvenance(unittest.TestCase):
         sha_items = [
             item
             for item in sr["ContentSequence"]
-            if item["ConceptNameCodeSequence"]["CodeValue"] == "E001-SHA256"
+            if item["ConceptNameCodeSequence"][0]["CodeValue"] == "E001-SHA256"
         ]
         self.assertEqual(len(sha_items), 1)
-        self.assertEqual(sha_items["TextValue"], expected_hash)
+        self.assertEqual(sha_items[0]["TextValue"], expected_hash)
         self.assertEqual(len(expected_hash), 64)
 
     def test_blocks_low_cqi_export(self) -> None:

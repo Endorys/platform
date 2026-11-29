@@ -1,0 +1,43 @@
+﻿"""
+ENDORYS Platform — Form 2 Working Example Table Generator (Task #68C)
+
+Converts empirical 4-state curved-phantom bench captures into summary tables
+comparing ungated vs. CQI-gated Speed-of-Sound (SoS) Coefficient of Variation (CV%).
+
+License: Apache-2.0 (Software) — Hardware & closed-loop CQI gating patent rights
+reserved under Indian Patent Application No. 202641134091 (Patent Pending).
+"""
+
+from __future__ import annotations
+
+import math
+from statistics import mean, stdev
+
+
+def summarize_four_state_runs(
+    state_records: list[dict[str, float | str]],
+    cqi_threshold: float = 0.65,
+) -> dict[str, float | int]:
+    """Computes ungated vs. CQI-gated SoS mean and Coefficient of Variation (CV%)."""
+    all_sos = [float(r["sos_m_s"]) for r in state_records]
+    gated_sos = [
+        float(r["sos_m_s"])
+        for r in state_records
+        if float(r["cqi_score"]) >= cqi_threshold
+    ]
+
+    ungated_mean = mean(all_sos)
+    ungated_cv = (stdev(all_sos) / ungated_mean * 100.0) if len(all_sos) > 1 else 0.0
+
+    gated_mean = mean(gated_sos) if gated_sos else math.nan
+    gated_cv = (stdev(gated_sos) / gated_mean * 100.0) if len(gated_sos) > 1 else 0.0
+
+    return {
+        "total_frames": len(all_sos),
+        "accepted_frames": len(gated_sos),
+        "rejected_frames": len(all_sos) - len(gated_sos),
+        "ungated_sos_mean_m_s": round(ungated_mean, 2),
+        "ungated_cv_percent": round(ungated_cv, 2),
+        "gated_sos_mean_m_s": round(gated_mean, 2) if not math.isnan(gated_mean) else 0.0,
+        "gated_cv_percent": round(gated_cv, 2),
+    }
