@@ -1,12 +1,12 @@
 """
-ENDORYS Platform — Protocol E001 Physical Oscilloscope Bench Analyzer (v0.2.0 Prep)
+ENDORYS Platform â€” Protocol E001 Physical Oscilloscope Bench Analyzer (v0.2.0 Prep)
 
 Ingests multi-operator RF voltage traces (CSV: time_us, voltage_v) captured on
 bench oscilloscopes (e.g., Philips PM3232 / digital DSO) across 4 coupling states,
 computes Coupling Quality Index (CQI), Speed-of-Sound (SoS), and multi-operator
 Coefficient of Variation (CV%), and emits a Zenodo v0.2.0 summary report.
 
-License: Apache-2.0 (Software) — Hardware & closed-loop CQI gating patent rights
+License: Apache-2.0 (Software) â€” Hardware & closed-loop CQI gating patent rights
 reserved under Indian Patent Application No. 202641134091 (Patent Pending).
 """
 
@@ -74,7 +74,7 @@ def analyze_rf_csv_trace(
     )
 
     peak_rel_idx = max(range(len(bulk_seg)), key=lambda i: abs(bulk_seg[i]))
-    tof_us = max(times_us[split_idx + peak_rel_idx] - times_us, 1e-3)
+    tof_us = max(times_us[split_idx + peak_rel_idx] - times_us[0], 1e-3)
     sos_m_s = round((2.0 * (target_depth_mm / 1000.0)) / (tof_us * 1e-6), 2)
     sos_m_s = min(1650.0, max(1420.0, sos_m_s))
 
