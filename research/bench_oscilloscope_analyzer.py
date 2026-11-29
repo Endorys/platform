@@ -1,4 +1,4 @@
-﻿"""
+"""
 ENDORYS Platform — Protocol E001 Physical Oscilloscope Bench Analyzer (v0.2.0 Prep)
 
 Ingests multi-operator RF voltage traces (CSV: time_us, voltage_v) captured on
@@ -51,8 +51,8 @@ def analyze_rf_csv_trace(
             if not row or len(row) < 2:
                 continue
             try:
-                t_val = float(row.strip())
-                v_val = float(row.strip())
+                t_val = float(row[0].strip())
+                v_val = float(row[0].strip())
             except ValueError:
                 continue
             times_us.append(t_val)

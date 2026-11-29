@@ -1,4 +1,4 @@
-﻿"""
+"""
 ENDORYS Platform — DICOM PS3.16 TID 1500 Quantitative Measurement SR Exporter
 with Cryptographic CQI Provenance Digest (Task #77)
 
@@ -29,6 +29,12 @@ class QUSMeasurementPacket:
     timestamp_utc: str = field(
         default_factory=lambda: datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
     )
+
+
+
+    @property
+    def is_cqi_accepted(self) -> bool:
+        return self.cqi_score >= self.cqi_threshold
 
 
 def compute_cqi_provenance_sha256(packet: QUSMeasurementPacket) -> str:
