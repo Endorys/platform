@@ -1,4 +1,4 @@
-﻿"""
+"""
 ENDORYS Platform — Quantitative Ultrasound Pathology & Biomarker Reference Matrix
 
 Maps major human pathology domains (metabolic/hepatic steatosis & fibrosis,

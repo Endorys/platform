@@ -2,11 +2,6 @@
 ENDORYS Platform — DICOM PS3.16 TID 1500 Quantitative Measurement SR Exporter
 with Cryptographic CQI Provenance Digest (Task #77)
 
-Serializes CQI-gated quantitative ultrasound (QUS) measurements—Speed-of-Sound
-(SoS), frequency-dependent attenuation, curvature radius, Coupling Quality
-Index (CQI), and a tamper-evident SHA-256 provenance digest—into a DICOM
-PS3.16 TID 1500 Structured Report JSON payload.
-
 License: Apache-2.0 (Software) — Hardware & closed-loop CQI gating patent rights
 reserved under Indian Patent Application No. 202641134091 (Patent Pending).
 """
@@ -28,6 +23,8 @@ class QUSMeasurementPacket:
     attenuation_db_cm_mhz: float
     cqi_score: float
     curvature_radius_mm: float
+    center_frequency_mhz: float = 1.70
+    operator_id: str = "ENDORYS-OPERATOR"
     cqi_threshold: float = 0.65
     timestamp_utc: str = field(
         default_factory=lambda: datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
@@ -44,6 +41,8 @@ def compute_cqi_provenance_sha256(packet: QUSMeasurementPacket) -> str:
             "attenuation_db_cm_mhz": round(packet.attenuation_db_cm_mhz, 4),
             "cqi_score": round(packet.cqi_score, 4),
             "curvature_radius_mm": round(packet.curvature_radius_mm, 2),
+            "center_frequency_mhz": round(packet.center_frequency_mhz, 3),
+            "operator_id": packet.operator_id,
             "timestamp_utc": packet.timestamp_utc,
         },
         sort_keys=True,
