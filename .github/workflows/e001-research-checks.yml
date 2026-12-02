@@ -1,18 +1,23 @@
-# SPDX-License-Identifier: Apache-2.0
+﻿# SPDX-License-Identifier: Apache-2.0
 # Copyright 2026 Sadhu Shobab Bollipo
 name: E001 research software checks
+
 on:
   push:
     paths:
       - 'research/**'
+      - 'tests/**'
       - '.github/workflows/e001-research-checks.yml'
   pull_request:
     paths:
       - 'research/**'
+      - 'tests/**'
       - '.github/workflows/e001-research-checks.yml'
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   software-only:
     name: Python ${{ matrix.python }} on ${{ matrix.os }}
@@ -27,14 +32,18 @@ jobs:
       run:
         working-directory: research
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
+      - name: Install pytest
+        run: python -m pip install --upgrade pip pytest
       - name: Test schema, provenance and failure handling
-        run: python -m unittest e001_tests -v
+        run: |
+          python -m unittest e001_tests -v
+          python -m pytest ../tests -v
       - name: Run synthetic demonstration (not hardware validation)
         run: python e001_demo.py --out e001_ci_output
       - name: Check local Markdown file links
