@@ -1,6 +1,6 @@
 ﻿# Protocol E001 — Global University Curved-Phantom Benchmark Challenge (Task #83)
 
-M/s Endorys (`UDYAM-KR-03-0786660`, Bengaluru) invites biomedical engineering,
+Endorys (`UDYAM-KR-03-0786660`, Bengaluru) invites biomedical engineering,
 acoustics, and non-destructive testing laboratories worldwide to benchmark
 curved-surface quantitative ultrasound repeatability using open reference fixtures.
 

@@ -15,4 +15,4 @@ Open-hardware reference CAD fixtures for evaluating curved-surface acoustic coup
 
 ## Licensing & Intellectual Property Notice
 * **Reference Fixtures (`CC-BY-4.0`):** Free for academic, metrology, and non-commercial research benchmarking.
-* **Patent Reservation:** Commercial hardware embodiments and closed-loop CQI frame-gating architectures are covered by Indian Patent Application No. `202641134091` (Patent Pending, M/s Endorys).
+* **Patent Reservation:** Commercial hardware embodiments and closed-loop CQI frame-gating architectures are covered by Indian Patent Application No. `202641134091` (Patent Pending, Endorys).

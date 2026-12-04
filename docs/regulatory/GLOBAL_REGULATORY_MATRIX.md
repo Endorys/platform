@@ -1,6 +1,6 @@
 ﻿# Global Regulatory & Acoustic Safety Equivalence Matrix (`IEC 60601-2-37:2024`)
 
-Reference regulatory mapping for **M/s Endorys (`ENDORYS™`, Indian Patent Application No. `202641134091`)** conformable quantitative ultrasound (QUS) architectures across major global medical device jurisdictions.
+Reference regulatory mapping for **Endorys (`ENDORYS™`, Indian Patent Application No. `202641134091`)** conformable quantitative ultrasound (QUS) architectures across major global medical device jurisdictions.
 
 | Regulatory Parameter | US FDA (`21 CFR 892.1550 / .1560`) | EU MDR (`2017/745` — Rule 10) | Japan PMDA (`MHLW / JIS T 0601-2-37`) | India CDSCO (`MDR 2017`) |
 | :--- | :--- | :--- | :--- | :--- |

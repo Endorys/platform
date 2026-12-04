@@ -1,5 +1,5 @@
 ﻿# Deterministic Coupling Quality Index (CQI) Gating for Operator-Independent Quantitative Ultrasound on Non-Planar Surfaces
-Author: Sadhu Shobab Bollipo (M/s Endorys, Bengaluru, India)
+Author: Sadhu Shobab Bollipo (Endorys, Bengaluru, India)
 Archival Software and Benchmark DOI: https://doi.org
 Patent Reference: Indian Patent Application No. 202641134091 (Priority Date: 07 November 2026)
 

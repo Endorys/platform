@@ -1,5 +1,5 @@
 ﻿# ENDORYS Technical Disclosure v0.1.1: Alternative Coupling and Transducer Modalities for Conformable QUS
-Author: Sadhu Shobab Bollipo (M/s Endorys, Bengaluru, India) | Date: November 26, 2026
+Author: Sadhu Shobab Bollipo (Endorys, Bengaluru, India) | Date: November 26, 2026
 Patent Reference: Indian Patent Application No. 202641134091 | DOI: https://doi.org
 
 Purpose: Timestamped open defensive publication establishing prior art on alternative physical implementations so third parties cannot patent narrow hardware workarounds:
