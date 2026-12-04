@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24555614.svg)](https://doi.org/10.5281/zenodo.24555614)
+﻿[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24555614.svg)](https://doi.org/10.5281/zenodo.24555614)
 
 
 # Endorys
@@ -9,7 +9,7 @@ An independent research and technology venture with selectively open documentati
 
 ## Run the Acoustic Reference Test (E001) research package
 
-[Start here: runnable research package](research/e001_README.md) · [Protocol](research/e001_PROTOCOL.md) · [Record schema](research/e001_record.schema.json) · [Automated software checks](https://github.com/Endorys/platform/actions/workflows/e001-research-checks.yml)
+[Start here: runnable research package](research/e001_README.md) Â· [Protocol](research/e001_PROTOCOL.md) Â· [Record schema](research/e001_record.schema.json) Â· [Automated software checks](https://github.com/Endorys/platform/actions/workflows/e001-research-checks.yml)
 
 The package includes raw-file integrity checks, waveform quality checks, an illustrative peak estimator, partial uncertainty reporting, plots, synthetic examples and physical-experiment planning templates. Python 3.11+; no third-party runtime dependencies.
 
@@ -27,11 +27,11 @@ python -m unittest e001_tests -v
 
 Exploring how controlled acoustic interrogation, conformal sensing and calibrated analysis could characterize tissue response across clinical and materials research.
 
-[Documentation](docs/README.md) · [Get started](GETTING_STARTED.md) · [Research status](docs/STATUS.md) · [Branches](docs/BRANCHES.md) · [Contribute](CONTRIBUTING.md)
+[Documentation](docs/README.md) Â· [Get started](GETTING_STARTED.md) Â· [Research status](docs/STATUS.md) Â· [Branches](docs/BRANCHES.md) Â· [Contribute](CONTRIBUTING.md)
 
 ![Endorys platform concept](images/Endorys_General_Introduction_Cover.png)
 
-**Concept illustration—not a prototype or measured output.**
+**Concept illustrationâ€”not a prototype or measured output.**
 
 
 ## What is here today?
@@ -47,7 +47,7 @@ Exploring how controlled acoustic interrogation, conformal sensing and calibrate
 
 ## Choose your path
 
-| I want to… | Start here |
+| I want toâ€¦ | Start here |
 |---|---|
 | Understand the platform | [Architecture](research/ARCHITECTURE.md) |
 | Assess scientific credibility | [Evidence and validation guide](docs/EVIDENCE.md) |
@@ -60,13 +60,13 @@ Exploring how controlled acoustic interrogation, conformal sensing and calibrate
 
 Matrix provides the proposed sensing surface; Interface defines contact and controlled loading; Insight processes registered measurements; Continuum preserves longitudinal context. Bench, Evidence and Challenge support reproducibility and critical evaluation. Explore, Vascular, Surgical and Therapy investigate specific applications.
 
-[See all branches](docs/BRANCHES.md) · [View the visual gallery](images/README.md)
+[See all branches](docs/BRANCHES.md) Â· [View the visual gallery](images/README.md)
 
 ## Immediate goal and invitation
 
 **Immediate goal: a reproducible acoustic phantom bench test.** Establish a repeatable fixed-geometry acoustic phantom baseline, then determine whether coupling, geometry and routing errors permit the intended measurement. See the [Acoustic Reference Test](research/EXPERIMENT_001.md) and the [evidence-gated roadmap](research/ROADMAP.md).
 
-**Invitation: independent protocol review.** We invite an ultrasound/acoustic measurement researcher to review the [Acoustic Reference Test](research/EXPERIMENT_001.md), especially coupling controls, geometry uncertainty and acceptance criteria, before physical data collection. Please open an [Experiment proposal issue](https://github.com/Endorys/platform/issues/new/choose) titled “Acoustic Reference Test — independent protocol review.”
+**Invitation: independent protocol review.** We invite an ultrasound/acoustic measurement researcher to review the [Acoustic Reference Test](research/EXPERIMENT_001.md), especially coupling controls, geometry uncertainty and acceptance criteria, before physical data collection. Please open an [Experiment proposal issue](https://github.com/Endorys/platform/issues/new/choose) titled â€œAcoustic Reference Test â€” independent protocol review.â€
 
 ## Repository map
 
@@ -89,17 +89,17 @@ Founded by **Sadhu Shobab Bollipo**, Bengaluru, India. Endorys continues the pro
 
 #### International Standards & Regulatory Alignment
 
-The **ENDORYS™ (E001)** coupling-integrity and quantitative ultrasound repeatability framework is structured around established international clinical, medical safety, and industrial non-destructive testing (NDT) standards: 
+The **ENDORYSâ„¢ (E001)** coupling-integrity and quantitative ultrasound repeatability framework is structured around established international clinical, medical safety, and industrial non-destructive testing (NDT) standards:Â 
 
-#### 1. Clinical Quantitative Ultrasound (AIUM–RSNA QIBA PEQUS)
+#### 1. Clinical Quantitative Ultrasound (AIUMâ€“RSNA QIBA PEQUS)
 
 * **Biomarker Repeatability:** Evaluates inter-placement **Coefficient of Variation (CV%)**, **Time-of-Flight (ToF)** stability, and amplitude attenuation consistency across non-planar tissue-mimicking phantoms (1540 m/s soft-tissue background, 1585 m/s stiff inclusion).
 * **Operator Independence:** Isolates and removes contact-pressure and interfacial air-gap variability required by the **RSNA Quantitative Imaging Biomarkers Alliance (QIBA) Pulse-Echo Quantitative Ultrasound (PEQUS)** profiles.
 
 #### 2. Medical Electrical & Software Safety (IEC 60601-2-37:2024 & IEC 62304)
 
-* **Acoustic Output & Thermal Safety (IEC 60601-2-37:2024, Ed. 3.0):** Designed for low-intensity sequential pitch-catch interrogation (~100 kPa peak acoustic pressure at 1.7–2.4 MHz), operating well below diagnostic Mechanical Index (MI ≤ 1.9) and Thermal Index (TIS/TIB ≤ 1.0) limits.
-* **Deterministic Safety Gating (IEC 62304 & ISO 14971):** Implements auditable, rule-based **Coupling Quality Index (CQI)** frame rejection—preventing decoupled or air-gap corrupted waveforms from propagating into downstream diagnostic metrics without black-box neural-network drift.
+* **Acoustic Output & Thermal Safety (IEC 60601-2-37:2024, Ed. 3.0):** Designed for low-intensity sequential pitch-catch interrogation (~100 kPa peak acoustic pressure at 1.7â€“2.4 MHz), operating well below diagnostic Mechanical Index (MI â‰¤ 1.9) and Thermal Index (TIS/TIB â‰¤ 1.0) limits.
+* **Deterministic Safety Gating (IEC 62304 & ISO 14971):** Implements auditable, rule-based **Coupling Quality Index (CQI)** frame rejectionâ€”preventing decoupled or air-gap corrupted waveforms from propagating into downstream diagnostic metrics without black-box neural-network drift.
 
 #### 3. Industrial Curved-Surface NDT (ASTM E1316 / ISO 16810)
 
@@ -111,4 +111,4 @@ The **ENDORYS™ (E001)** coupling-integrity and quantitative ultrasound repeata
 * **Permanent Archival Citation:** Benchmark releases are permanently archived on Zenodo under **[DOI: 10.5281/zenodo.24555614](https://doi.org/10.5281/zenodo.24555614)**.
 Current stage: research concept and synthetic example. No validated medical device, clinical performance or therapeutic efficacy is asserted. See [scope and limits](research/RESEARCH_SAFETY_AND_LIMITS.md).
 
-Covered original software is licensed under Apache-2.0 and covered original documentation under CC BY 4.0; the file-specific scope and Acoustic Reference Test package policy determine coverage. Hardware designs, generated visuals and third-party material are excluded unless separately licensed. See [license scope](LICENSE.md) before reuse. Citation information is in [CITATION.cff](CITATION.cff). Contact: [sadhu.shobab@gmail.com](mailto:sadhu.shobab@gmail.com).
+Covered original software is licensed under Apache-2.0 and covered original documentation under CC BY 4.0; the file-specific scope and Acoustic Reference Test package policy determine coverage. Hardware designs, generated visuals and third-party material are excluded unless separately licensed. See [license scope](LICENSE.md) before reuse. Citation information is in [CITATION.cff](CITATION.cff). Contact: [sadhu@endorys.com](mailto:sadhu@endorys.com).

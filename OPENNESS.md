@@ -1,4 +1,4 @@
-# Selective openness and commercial boundaries
+﻿# Selective openness and commercial boundaries
 
 Adopted 6 November 2026. Maintainer: Sadhu Shobab Bollipo.
 
@@ -61,7 +61,7 @@ Hold release while a required rights or confidentiality question remains unresol
 
 Public contributions remain under the applicable existing component terms. No copyright assignment, exclusive commercial right or contributor agreement is created by submitting a contribution. Any different arrangement must be separately agreed before work begins; contributors retain their rights except for permissions they actually grant.
 
-Discuss scope without revealing confidential implementation details. For a private collaboration enquiry, first email a non-confidential description to [sadhu.shobab@gmail.com](mailto:sadhu.shobab@gmail.com). Email contact does not itself create an NDA; agree confidentiality and access before sharing sensitive material.
+Discuss scope without revealing confidential implementation details. For a private collaboration enquiry, first email a non-confidential description to [sadhu@endorys.com](mailto:sadhu@endorys.com). Email contact does not itself create an NDA; agree confidentiality and access before sharing sensitive material.
 
 ## Commercial development
 
