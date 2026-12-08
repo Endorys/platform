@@ -1,6 +1,6 @@
 # Dated integrated technical evaluation
 
-Original analysis: 16 October 2026; renamed 26 October 2026. This historical engineering assessment predates the complete branch recovery. The current [branch register](../BRANCH_REGISTER.md) and [Explore register](../explore.md) take precedence for naming and scope. Qualitative judgments are not measured readiness, costs or performance.
+Original analysis: 16 October 2026; renamed 26 October 2026. This historical engineering assessment predates the complete branch recovery. The current [branch register](../docs/BRANCHES.md) and [Explore register](../explore.md) take precedence for naming and scope. Qualitative judgments are not measured readiness, costs or performance.
 
 # Endorys: integrated branch and subbranch evaluation
 

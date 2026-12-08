@@ -25,7 +25,7 @@ The acquisition sequence is: enter safe state, select source, select path, settl
 | Surgical | Proposed intraoperative assistance | Sterile workflow, access, registration and clinical validation |
 | Vascular | Vascular application programme | Anatomy-specific measurement and clinical endpoints |
 
-See the [canonical branch register](../BRANCH_REGISTER.md). Research programmes overlap; they are not independent proven products.
+See the [canonical branch register](../docs/BRANCHES.md). Research programmes overlap; they are not independent proven products.
 
 ## Other sensor streams
 Force/strain can establish loading context. Bioimpedance can measure electrical response within electrode-dependent sensitivity volumes. Motion sensing can help track pose but does not automatically recover accurate transducer geometry. Optical, temperature and surface EMG channels are optional and sample different depths and spatial supports. A common timestamp does not make these channels spatially equivalent. Each needs calibration, registration and an explicit reason to exist.
@@ -39,7 +39,7 @@ Begin with tethered, fixed-geometry, non-biological phantoms and external instru
 
 ## Architecture refinement — 29 October 2026
 
-This refinement organizes the existing names; it does not introduce new products or establish physical performance. The [branch register](../BRANCH_REGISTER.md) remains the canonical naming source.
+This refinement organizes the existing names; it does not introduce new products or establish physical performance. The [branch register](../docs/BRANCHES.md) remains the canonical naming source.
 
 ### Five architectural layers
 
