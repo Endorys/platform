@@ -84,7 +84,7 @@ Endorys intends to pursue paid R&D and potential licensing of separately develop
 
 ## Project and reuse
 
-Founded by **Sadhu Shobab Bollipo**, Bengaluru, India. Endorys continues the programme previously called JUPITER, preserving its breast-first motivation and later clinical and materials/NDT exploration.
+Founded by **Sadhu Shobab Bollipo**, Bengaluru, India. Endorys preserves its breast-first motivation and later clinical and materials/NDT exploration.
 
 
 #### International Standards & Regulatory Alignment
@@ -107,7 +107,7 @@ The **ENDORYSâ„¢ (E001)** coupling-integrity and quantitative ultrasound rep
 
 #### 4. Open Data & Benchmark Interoperability
 
-* **Supported Formats:** Ingests standard CSV waveform captures (Philips PM3232 oscilloscope / k-wave-python FDTD simulations) alongside HDF5 **Ultrasound File Format (.uff)** datasets (research/uff_loader.py).
+* **Supported Formats:** Ingests standard CSV waveform captures (bench oscilloscope / k-wave-python FDTD simulations) alongside HDF5 **Ultrasound File Format (.uff)** datasets (research/uff_loader.py).
 * **Permanent Archival Citation:** Benchmark releases are permanently archived on Zenodo under **[DOI: 10.5281/zenodo.24555614](https://doi.org/10.5281/zenodo.24555614)**.
 Current stage: research concept and synthetic example. No validated medical device, clinical performance or therapeutic efficacy is asserted. See [scope and limits](research/RESEARCH_SAFETY_AND_LIMITS.md).
 

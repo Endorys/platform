@@ -2,7 +2,7 @@
 ENDORYS Platform â€” Protocol E001 Physical Oscilloscope Bench Analyzer (v0.2.0 Prep)
 
 Ingests multi-operator RF voltage traces (CSV: time_us, voltage_v) captured on
-bench oscilloscopes (e.g., Philips PM3232 / digital DSO) across 4 coupling states,
+bench oscilloscopes (e.g., analog / digital DSO) across 4 coupling states,
 computes Coupling Quality Index (CQI), Speed-of-Sound (SoS), and multi-operator
 Coefficient of Variation (CV%), and emits a Zenodo v0.2.0 summary report.
 

@@ -1,7 +1,7 @@
 ﻿"""
 ENDORYS Platform — Interactive Bench Capture Logger (Tasks #21, #90, #22-#26)
 
-Prompts for raw Philips PM3232 oscilloscope measurements (total arrival time,
+Prompts for raw bench oscilloscope measurements (total arrival time,
 boundary reflection V_bound, bulk packet V_bulk, curvature radius, and water temp),
 subtracts the 3.70 us two-wall acrylic standoff via THROUGH_ACRYLIC_TANK (for flat
 tank runs), computes empirical Speed-of-Sound (SoS) and CQI (tau = 0.75), and
@@ -37,7 +37,7 @@ def log_measurement(output_csv: Path = Path("protocol_e001_empirical.csv")) -> N
     radius_mm = float(input("Curvature radius in mm [35 / 60 / 90, or 150 for flat tank] (default: 150): ").strip() or "150")
     path_mm = float(input(f"Acoustic path length in mm (default: {preset.inner_path_mm:.1f}): ").strip() or str(preset.inner_path_mm))
     temp_c = float(input("Fluid/phantom temperature in C (default: 25.0): ").strip() or "25.0")
-    t_total_us = float(input("PM3232 Total Arrival Time t_total in us (e.g., 103.9): ").strip())
+    t_total_us = float(input("Oscilloscope Total Arrival Time t_total in us (e.g., 103.9): ").strip())
     v_bound_mv = float(input("Boundary Ringing V_bound peak-to-peak in mV (e.g., 42.5): ").strip())
     v_bulk_mv = float(input("Through-Medium / Bulk Packet V_bulk peak-to-peak in mV (e.g., 318.0): ").strip())
 
