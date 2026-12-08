@@ -101,7 +101,7 @@ PATHOLOGY_BIOMARKER_MATRIX: dict[str, PathologyBiomarkerEntry] = {
         conditions_covered="Neonatal HIE, hydrocephalus, IVH, pediatric hip dysplasia (DDH), elevated ICP via optic nerve sheath (ONSD)",
         anatomical_profile_key="PEDIATRIC_NEONATAL",
         acoustic_physics_mechanism="Ultra-low-pressure conformal interface conforms to R=12-45 mm fontanelle/eyelid without compression.",
-        expected_biomarker_shift="Motion-gated CQI >= 0.82 cranial/ocular acoustic window stability.",
+        expected_biomarker_shift="Coupling-gated CQI >= 0.82 cranial/ocular acoustic window stability.",
     ),
 }
 
