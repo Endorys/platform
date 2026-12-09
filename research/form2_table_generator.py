@@ -1,4 +1,4 @@
-﻿"""
+"""
 ENDORYS Platform — Form 2 Working Example Table Generator (Task #68C)
 
 Converts empirical 4-state curved-phantom bench captures into summary tables
@@ -26,7 +26,7 @@ def summarize_four_state_runs(
     gated_sos = [
         float(r.get("sos_m_s", r.get("measured_sos_m_s", 0.0)))
         for r in state_records
-        if float(r["cqi_score"]) >= cqi_threshold
+        if float(r.get("cqi_score", r.get("cqi", 0.0))) >= cqi_threshold
     ]
 
     ungated_mean = mean(all_sos)

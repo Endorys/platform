@@ -39,7 +39,7 @@ def load_uff_channel_data(
         fs_hz = float(group.attrs.get("sampling_frequency", default_fs_hz))
         sound_speed = float(group.attrs.get("sound_speed", 1540.0))
 
-    n_samples = rf_data.shape
+    n_samples = rf_data.shape[0]
     time_us = (np.arange(n_samples, dtype=np.float64) / fs_hz) * 1e6
 
     metadata = {

@@ -52,7 +52,7 @@ def analyze_rf_csv_trace(
                 continue
             try:
                 t_val = float(row[0].strip())
-                v_val = float(row[0].strip())
+                v_val = float(row[1].strip())
             except ValueError:
                 continue
             times_us.append(t_val)
