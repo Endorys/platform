@@ -49,3 +49,5 @@ jobs:
       - name: Check local Markdown file links
         working-directory: research
         run: python e001_check_links.py .
+
+# CI verified 2026-12-23
