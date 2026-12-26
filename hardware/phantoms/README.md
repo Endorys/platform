@@ -1,4 +1,4 @@
-﻿# Protocol E001 — 3D-Printable Curved Phantom & Probe Cradle Fixtures
+# Protocol E001 — 3D-Printable Curved Phantom & Probe Cradle Fixtures
 
 Open-hardware reference CAD fixtures for evaluating curved-surface acoustic coupling repeatability and **Coupling Quality Index (CQI)** gating under **Protocol E001** (`Zenodo DOI: 10.5281/zenodo.24555614`).
 
@@ -10,7 +10,7 @@ Open-hardware reference CAD fixtures for evaluating curved-surface acoustic coup
 1. **Material:** PETG or PLA (`0.20 mm` layer height, `20%` gyroid infill, watertight perimeter walls `>= 3`).
 2. **Tissue-Mimicking Phantom Fill (`~1540 m/s`, `~1.50 MRayl`):**
    * Degassed distilled water (`91.5% w/w`) + food-grade porcine/bovine gelatin (`5.5% w/w`, 250 Bloom) + 1-propanol (`3.0% w/w` for `1540 m/s` SoS tuning).
-   * Thread `0.5 mm` monofilament lines through the `20 mm` and `40 mm` ports before pouring, seal ends with silicone, and cure at `4 °C` for `12 hours`.
+   * Thread `0.5 mm` monofilament lines through the `20 mm` and `40 mm` ports before pouring, seal ends with silicone, and cure at `4  degC` for `12 hours`.
 3. **Exporting STL Files:** Open `endorys_curved_phantom.scad` in OpenSCAD, set `radius_mm` (`35`, `60`, or `90`), press `F6` (Render), and export `.stl`.
 
 ## Licensing & Intellectual Property Notice

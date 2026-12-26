@@ -1,5 +1,5 @@
 """
-ENDORYS Platform â€” Quantitative Ultrasound Pathology & Biomarker Reference Matrix
+ENDORYS Platform — Quantitative Ultrasound Pathology & Biomarker Reference Matrix
 
 Maps major human pathology domains (metabolic/hepatic steatosis & fibrosis,
 oncology/glandular lesions, vascular atherosclerosis, musculoskeletal tendinopathy
@@ -10,7 +10,7 @@ profiles, acoustic tissue physics shifts (SoS & attenuation), and CQI gates.
 Disclaimer: Pre-prototype research reference taxonomy only. Not a clinical
 diagnostic decision tool.
 
-License: Apache-2.0 (Software) â€” Hardware & closed-loop CQI gating patent rights
+License: Apache-2.0 (Software) — Hardware & closed-loop CQI gating patent rights
 reserved under Indian Patent Application No. 202641134091 (Patent Pending).
 """
 

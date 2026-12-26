@@ -31,7 +31,7 @@ Generate and retain the randomized run order using a recorded seed before acquis
 
 ## Acquisition sequence
 
-Record readiness and instrument limits → establish reference configuration → acquire calibration/blank records as appropriate → execute randomized run → preserve native raw data → record contact/geometry/temperature/operator observations → verify file integrity → register exclusions without deleting failed runs. Compare reference before/after the sequence for drift. Keep raw exports separate from converted CSV and record conversion software/version and hashes.
+Record readiness and instrument limits -> establish reference configuration -> acquire calibration/blank records as appropriate -> execute randomized run -> preserve native raw data -> record contact/geometry/temperature/operator observations -> verify file integrity -> register exclusions without deleting failed runs. Compare reference before/after the sequence for drift. Keep raw exports separate from converted CSV and record conversion software/version and hashes.
 
 Start with a conventional direct source. Routed source/passive-contact comparison is a later experiment requiring matched drive/settings and measurement of loss, bandwidth, dispersion, leakage, settling and repeatability. Added sensors, conformity, therapy and people are outside this protocol.
 

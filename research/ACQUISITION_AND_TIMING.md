@@ -3,7 +3,7 @@
 A measurement record must identify the source, selected path, receiver channels, trigger event, clock domain, sample interval and calibration revision. Schedule source selection and mechanical loading explicitly; switching transients must settle before an accepted acquisition.
 
 ## State sequence
-Safe idle → select source → select path → verify/settle → trigger → receive window → integrity check → store raw record → deselect → safe idle. Timeouts, invalid paths and storage failures return to a defined safe state and produce a failed-run record.
+Safe idle -> select source -> select path -> verify/settle -> trigger -> receive window -> integrity check -> store raw record -> deselect -> safe idle. Timeouts, invalid paths and storage failures return to a defined safe state and produce a failed-run record.
 
 ## Clock integrity
 A shared clock is preferred where feasible, but must still be measured for channel skew and drift. If devices have independent clocks, record synchronization events and estimated offset/drift uncertainty. Do not infer simultaneous sampling from matching software timestamps. Preserve raw timing rather than resampling away discrepancies.

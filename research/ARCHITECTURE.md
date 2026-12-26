@@ -80,21 +80,21 @@ Organ-specific programmes consume the same proposed measurement core only where 
 
 ### Minimum interface contracts
 
-| Producer → consumer | Required record | Failure behaviour |
+| Producer -> consumer | Required record | Failure behaviour |
 |---|---|---|
-| Acquisition → Insight | Raw waveform reference and checksum, units, sample interval, channel ID, trigger convention, source settings, gain, geometry and calibration IDs | Mark missing, clipped, untriggered or uncalibrated records; retain raw data |
-| Interface/Matrix → Insight | Contact state, pose/geometry reference, load when measured, temperature when measured, synchronization information | Record unavailable channels explicitly; do not invent sensor values |
-| Insight → Continuum | Estimator/version, input IDs, quality status, units, uncertainty method, assumptions and rejection reasons | Do not present an invalid estimate as a valid result |
-| Continuum → application | Session/specimen IDs, protocol and hardware versions, comparable-baseline decision and provenance | Flag incomparable sessions before interpreting change |
-| Any layer → Evidence | Claim ID, supporting dataset/protocol, result, limitations and review status | Unmeasured or unsupported claims remain hypotheses |
+| Acquisition -> Insight | Raw waveform reference and checksum, units, sample interval, channel ID, trigger convention, source settings, gain, geometry and calibration IDs | Mark missing, clipped, untriggered or uncalibrated records; retain raw data |
+| Interface/Matrix -> Insight | Contact state, pose/geometry reference, load when measured, temperature when measured, synchronization information | Record unavailable channels explicitly; do not invent sensor values |
+| Insight -> Continuum | Estimator/version, input IDs, quality status, units, uncertainty method, assumptions and rejection reasons | Do not present an invalid estimate as a valid result |
+| Continuum -> application | Session/specimen IDs, protocol and hardware versions, comparable-baseline decision and provenance | Flag incomparable sessions before interpreting change |
+| Any layer -> Evidence | Claim ID, supporting dataset/protocol, result, limitations and review status | Unmeasured or unsupported claims remain hypotheses |
 
 These are required fields to formalize in the [data specification](DATA_SPECIFICATION.md), not a claim that a complete schema or implementation already exists.
 
 ### Separate the implementation paths
 
-**Baseline path:** conventional direct acoustic source/transducer arrangement → fixed non-biological phantom → receiver/digitizer → raw records → simple estimator and quality checks. This is the dependency for the [Acoustic Reference Test (E001)](EXPERIMENT_001.md).
+**Baseline path:** conventional direct acoustic source/transducer arrangement -> fixed non-biological phantom -> receiver/digitizer -> raw records -> simple estimator and quality checks. This is the dependency for the [Acoustic Reference Test (E001)](EXPERIMENT_001.md).
 
-**Routed research path:** source bank → experimentally characterized physical routing path → selected passive contact → phantom → distributed receivers. Compare this against the baseline, measuring loss, bandwidth, leakage, settling and repeatability before increasing node count. Routing feasibility remains unresolved.
+**Routed research path:** source bank -> experimentally characterized physical routing path -> selected passive contact -> phantom -> distributed receivers. Compare this against the baseline, measuring loss, bandwidth, leakage, settling and repeatability before increasing node count. Routing feasibility remains unresolved.
 
 **Later optional paths:** controlled mechanical loading, conformal/repositioned geometry and complementary sensors. Introduce one change at a time and measure its incremental contribution. AI, tomography and digital-twin outputs are separate research deliverables; they do not follow automatically from collecting multiple channels.
 

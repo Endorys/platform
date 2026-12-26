@@ -1,4 +1,4 @@
-﻿[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24555614.svg)](https://doi.org/10.5281/zenodo.24555614)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24555614.svg)](https://doi.org/10.5281/zenodo.24555614)
 
 
 # Endorys
@@ -31,7 +31,7 @@ Exploring how controlled acoustic interrogation, conformal sensing and calibrate
 
 ![Endorys platform concept](images/Endorys_General_Introduction_Cover.png)
 
-**Concept illustrationâ€”not a prototype or measured output.**
+**Concept illustration—not a prototype or measured output.**
 
 
 ## What is here today?
@@ -66,7 +66,7 @@ Matrix provides the proposed sensing surface; Interface defines contact and cont
 
 **Immediate goal: a reproducible acoustic phantom bench test.** Establish a repeatable fixed-geometry acoustic phantom baseline, then determine whether coupling, geometry and routing errors permit the intended measurement. See the [Acoustic Reference Test](research/EXPERIMENT_001.md) and the [evidence-gated roadmap](research/ROADMAP.md).
 
-**Invitation: independent protocol review.** We invite an ultrasound/acoustic measurement researcher to review the [Acoustic Reference Test](research/EXPERIMENT_001.md), especially coupling controls, geometry uncertainty and acceptance criteria, before physical data collection. Please open an [Experiment proposal issue](https://github.com/Endorys/platform/issues/new/choose) titled â€œAcoustic Reference Test â€” independent protocol review.â€
+**Invitation: independent protocol review.** We invite an ultrasound/acoustic measurement researcher to review the [Acoustic Reference Test](research/EXPERIMENT_001.md), especially coupling controls, geometry uncertainty and acceptance criteria, before physical data collection. Please open an [Experiment proposal issue](https://github.com/Endorys/platform/issues/new/choose) titled â€œAcoustic Reference Test — independent protocol review.â€
 
 ## Repository map
 
@@ -99,7 +99,7 @@ The **ENDORYSâ„¢ (E001)** coupling-integrity and quantitative ultrasound rep
 #### 2. Medical Electrical & Software Safety (IEC 60601-2-37:2024 & IEC 62304)
 
 * **Acoustic Output & Thermal Safety (IEC 60601-2-37:2024, Ed. 3.0):** Designed for low-intensity sequential pitch-catch interrogation (~100 kPa peak acoustic pressure at 1.7â€“2.4 MHz), operating well below diagnostic Mechanical Index (MI â‰¤ 1.9) and Thermal Index (TIS/TIB â‰¤ 1.0) limits.
-* **Deterministic Safety Gating (IEC 62304 & ISO 14971):** Implements auditable, rule-based **Coupling Quality Index (CQI)** frame rejectionâ€”preventing decoupled or air-gap corrupted waveforms from propagating into downstream diagnostic metrics without black-box neural-network drift.
+* **Deterministic Safety Gating (IEC 62304 & ISO 14971):** Implements auditable, rule-based **Coupling Quality Index (CQI)** frame rejection—preventing decoupled or air-gap corrupted waveforms from propagating into downstream diagnostic metrics without black-box neural-network drift.
 
 #### 3. Industrial Curved-Surface NDT (ASTM E1316 / ISO 16810)
 

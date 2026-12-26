@@ -19,12 +19,12 @@ from statistics import mean, stdev
 
 def summarize_four_state_runs(
     state_records: list[dict[str, float | str]],
-    cqi_threshold: float = 0.65,
+    cqi_threshold: float = 0.75,
 ) -> dict[str, float | int]:
     """Computes ungated vs. CQI-gated SoS mean and Coefficient of Variation (CV%)."""
-    all_sos = [float(r.get("sos_m_s", r.get("measured_sos_m_s", 0.0))) for r in state_records]
+    all_sos = [float(r.get("sos_m_s", r.get("sos_ms", r.get("measured_sos_m_s", 0.0)))) for r in state_records]
     gated_sos = [
-        float(r.get("sos_m_s", r.get("measured_sos_m_s", 0.0)))
+        float(r.get("sos_m_s", r.get("sos_ms", r.get("measured_sos_m_s", 0.0))))
         for r in state_records
         if float(r.get("cqi_score", r.get("cqi", 0.0))) >= cqi_threshold
     ]
@@ -46,7 +46,7 @@ def summarize_four_state_runs(
     }
 
 
-def load_and_summarize_csv(csv_path: Path, cqi_threshold: float = 0.65) -> dict[str, float | int]:
+def load_and_summarize_csv(csv_path: Path, cqi_threshold: float = 0.75) -> dict[str, float | int]:
     """Load rows from log_bench_capture.py CSV and compute Form 2 summary metrics."""
     with csv_path.open("r", encoding="utf-8") as f:
         records = list(csv.DictReader(f))

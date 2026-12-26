@@ -221,7 +221,7 @@ These priorities rank suitability for a first physical demonstration under the a
 | VIA procedural monitoring | Can a defined procedural event be detected with reliable quality-aware sensing? | Freeze one event and anatomy; observational monitoring is separate from robotic control or autonomous intervention |
 | Transcranial/neurovascular | Can useful signals be obtained through a specific skull window? | Conformal precedent [P1] does not remove skull/coverage constraints; defer as first platform proof |
 
-**Candidate sequence:** calibrated soft-material phantom → muscle-like anisotropic phantom with electrical properties → constrained muscle/force research study after safety → one selected clinical endpoint. Keep oncology, deep organs, transcranial work and procedural autonomy as separate later programmes.
+**Candidate sequence:** calibrated soft-material phantom -> muscle-like anisotropic phantom with electrical properties -> constrained muscle/force research study after safety -> one selected clinical endpoint. Keep oncology, deep organs, transcranial work and procedural autonomy as separate later programmes.
 
 ## 11. Non-clinical and Endorys Explore transfer branches
 
