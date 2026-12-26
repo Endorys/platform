@@ -112,3 +112,6 @@ The **ENDORYSâ„¢ (E001)** coupling-integrity and quantitative ultrasound rep
 Current stage: research concept and synthetic example. No validated medical device, clinical performance or therapeutic efficacy is asserted. See [scope and limits](research/RESEARCH_SAFETY_AND_LIMITS.md).
 
 Covered original software is licensed under Apache-2.0 and covered original documentation under CC BY 4.0; the file-specific scope and Acoustic Reference Test package policy determine coverage. Hardware designs, generated visuals and third-party material are excluded unless separately licensed. See [license scope](LICENSE.md) before reuse. Citation information is in [CITATION.cff](CITATION.cff). Contact: [sadhu@endorys.com](mailto:sadhu@endorys.com).
+
+> **Frequency Normalization Note:** While Protocol E001 reference benchmarks use 1.7 MHz and 2.4 MHz (_2 / f_1 ≈ 1.41) for reproducible open verification, the underlying multi-frequency coupling architecture generalizes across  .5 MHz – 15 MHz (_2 / f_1 >= 1.25).
+
