@@ -54,7 +54,7 @@ Begin with architecture and the proof register, then follow the experiment roadm
 
 ## Intellectual Property & Legal Notice
 
-* **Entity:** Endorys (Registered MSME: `UDYAM-KR-03-0786660`, Bengaluru, Karnataka, India)
+* **Entity:** Endorys (Registered MSME: `UDYAM-KR-03-0786660` | DPIIT BHASKAR: `IN-1226-1004YT` | ORCID: `0009-0006-7846-7884` | Open Telemetry Schema: [Endorys/esmi-spec](https://github.com), Bengaluru, Karnataka, India)
 * **Trademark:** **ENDORYSâ„¢** is a proprietary trademark of Sadhu Shobab Bollipo trading as Endorys.
 * **Patent Pending:** Hardware architectures, segmented living-hinge carrier substrates, impedance-matched assisted-coupling interfaces, and closed-loop sequential coupling-verification systems implemented or benchmarked herein are the subject of **Indian Patent Application No. `202641134091`** (Priority Date: `07 November 2026`; PCT-eligible).
 * **Software License vs. Hardware Patent Rights:** Software scripts in this repository are licensed under `Apache-2.0` subject to the explicit hardware and system patent reservation in [`LICENSE.md`](../LICENSE.md).
